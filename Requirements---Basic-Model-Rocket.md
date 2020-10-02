@@ -6,6 +6,6 @@
 * Uses rocket engine ejection charge
 * 3D printed nose cone which include integral shock cord mount
 * Integrated Fins / Engine mount
-> * 4 fins
-> * Engine mounted in with plastic clip
+   * 4 fins
+   * Engine mounted in with plastic clip
 * Simulated in open rocket
