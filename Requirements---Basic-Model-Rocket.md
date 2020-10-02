@@ -9,3 +9,4 @@
    * 4 fins
    * Engine mounted in with plastic clip
 * Simulated in open rocket
+* No exterior fastener heads
