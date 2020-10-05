@@ -8,5 +8,6 @@
 * Integrated Fins / Engine mount
    * 4 fins
    * Engine mounted in with plastic clip
+   * Integrated launch lug
 * Simulated in open rocket
 * No exterior fastener heads
