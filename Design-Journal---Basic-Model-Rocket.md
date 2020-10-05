@@ -7,7 +7,8 @@ Engine mount concept was printed.  Changes are needed:
 * Clip was too elastic.  Need to stiffen
 * One clip side was bonded to wall of engine mount.  Will need to increase gap between clip and wall
 * Engine mount was a bit flimsy.  Need to increase wall thickness
-All in all, this was a good test.  In hindsight, I should definitely taken measurements from the engine itself before printing.
+
+All in all, this was a good test.  In hindsight, I should definitely taken measurements from the engine itself before printing.  I considering adding a metal slip so that the 3D printed parts would just need holes.  While appealing, I did not want to get myself into a situation where a small metal clip would have to be precisely formed to fit adequately.  That and the issue of having additional parts made me feel that I should simply come up with a better single part to fit all needs for the engine mount.
 
 ## 10-2-20
 Create a concept for a 3D printed integrated tail section.  Intent is that this is inserted into body tube and is engine mount and fins in one continuous part.  Must be sure to leave room glue the part in place.
