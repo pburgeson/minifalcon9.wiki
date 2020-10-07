@@ -1,5 +1,9 @@
 # Record of design process and decisions made for basic model rocket.
 
+## 10-7-20
+Design first version of 3D Printed Integrated Tail.  It includes fins, engine mount, and launch lug.
+![Integrated Tail v1 View 1](https://github.com/pburgeson/minifalcon9/blob/master/mechanical/Basic%20Model%20Rocket/images/Integrated%20Tail%20v1%20View%201.jpg)
+![Integrated Tail v1 View 2](https://github.com/pburgeson/minifalcon9/blob/master/mechanical/Basic%20Model%20Rocket/images/Integrated%20Tail%20v1%20View%202.jpg)
 ## 10-6-20
 3D Printed update to design to address issues from 10-5.  This version worked quite well.  I increased the width of the engine clips and made them thicker.  Widening the clips also stiffened the system but I'd say it was still a bit flimsy.  The wall thickness was higher but it required the printer to vibrate back and forth for the interior where I was going for a smooth 3 smooth shells.  I'll reduce wall thickness slightly to try to address this.  I may need to just get the open source controller for my printer to have more control.
 
