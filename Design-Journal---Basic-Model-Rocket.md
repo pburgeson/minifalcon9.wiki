@@ -1,5 +1,12 @@
 # Record of design process and decisions made for basic model rocket.
 
+## 10-6-20
+3D Printed update to design to address issues from 10-5.  This version worked quite well.  I increased the width of the engine clips and made them thicker.  Widening the clips also stiffened the system but I'd say it was still a bit flimsy.  The wall thickness was higher but it required the printer to vibrate back and forth for the interior where I was going for a smooth 3 smooth shells.  I'll reduce wall thickness slightly to try to address this.  I may need to just get the open source controller for my printer to have more control.
+
+[CAD Model](https://a360.co/30GIt5Y)
+
+![Engine Clips](https://github.com/pburgeson/minifalcon9/blob/master/mechanical/Basic%20Model%20Rocket/images/Engine%20Clips%20-%2010-6.jpg)
+
 ## 10-5-20
 Engine mount concept was printed.  Changes are needed:
 * Engine was way too loose of a fit.  It appears that the engine is actually 17.64 mm instead of 18 mm
@@ -13,4 +20,4 @@ All in all, this was a good test.  In hindsight, I should definitely taken measu
 ## 10-2-20
 Create a concept for a 3D printed integrated tail section.  Intent is that this is inserted into body tube and is engine mount and fins in one continuous part.  Must be sure to leave room glue the part in place.
 
-![Concept Sketch](https://github.com/pburgeson/minifalcon9/blob/master/mechanical/Basic%20Model%20Rocket/Integrated%20Tail%20Section%20Concept%20Sketch.png)
+![Concept Sketch](https://github.com/pburgeson/minifalcon9/blob/master/mechanical/Basic%20Model%20Rocket/images/Integrated%20Tail%20Section%20Concept%20Sketch.png)
