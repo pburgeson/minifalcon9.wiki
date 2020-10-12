@@ -1,5 +1,11 @@
 # Record of design process and decisions made for basic model rocket.
 
+## 10-11-20
+Closed bottom of integrated tail to support ejection charge.  I considered closing the top off but that would have created substantially more support material that would have to be removed after printing. Testing ejection charge may prove a need to reduce volume between the engine and the nose cone.
+
+## 10-8-20
+Test fit on rocket body and adjusted accordingly.  Took 2 partial prints to get test right.
+
 ## 10-7-20
 Design first version of 3D Printed Integrated Tail.  It includes fins, engine mount, and launch lug.
 ![Integrated Tail v1 View 1](https://github.com/pburgeson/minifalcon9/blob/master/mechanical/Basic%20Model%20Rocket/images/Integrated%20Tail%20v1%20View%201.jpg)
