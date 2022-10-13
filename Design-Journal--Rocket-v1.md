@@ -1,5 +1,5 @@
-# Rocket v1.0 Design Journal
-Record of design process and decisions made for basic model rocket.
+# Rocket v1 Design Journal
+Record of design process and decisions made for rocket v1.
 
 ## 10-11-20
 Closed bottom of integrated tail to support ejection charge.  I considered closing the top off but that would have created substantially more support material that would have to be removed after printing. Testing ejection charge may prove a need to reduce volume between the engine and the nose cone.
