@@ -3,7 +3,8 @@ Record of design process and decisions made for rocket v1.
 
 ## 2022-10-13
 Design new concept and reorganized project with version.  New concept uses custom avionics with an 18650 battery.  Ejection charge controlled by flight computer.  The parachute will be protected by placing the ejection charge on a moving bulkhead above the parachute. The engine doesn't have any significant restraining clips as it would have an ejection charge and therefore should only be pushed into the rocket.  Like the v0 design (formerly Basic Model Rocket), the nose cone has a nose cone 3D printed as a single piece.
-![Rocket v1.0 Concept](https://github.com/pburgeson/minifalcon9/blob/master/mechanical/Rocket%20v1/Rocket%20v1_0%20Concept.png)
+mechanical/Rocket V1/Rocket v1_0 Concept.png
+![Rocket v1.0 Concept](https://github.com/pburgeson/minifalcon9/blob/master/mechanical/Rocket%20V1/Rocket%20v1_0%20Concept.png)
 
 ## 2020-10-11
 Closed bottom of integrated tail to support ejection charge.  I considered closing the top off but that would have created substantially more support material that would have to be removed after printing. Testing ejection charge may prove a need to reduce volume between the engine and the nose cone.
