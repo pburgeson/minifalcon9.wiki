@@ -1,9 +1,15 @@
 # Rocket v1 Design Journal
 Record of design process and decisions made for rocket v1.
 
+## 2022-10-14
+Tweaked concept to place ejection charge on the fixed avionics housing.  This eliminates the issue of having the wiring for the ejection charge be attached a moving bulkhead.  This created a new issue of protecting the parachute from the ejection charge.  A moving bulkhead is shown, but some simple wadding may be an easier, more reliable solution.
+
+![Rocket v1.0 Concept](https://github.com/pburgeson/minifalcon9/blob/master/mechanical/Rocket%20V1/Rocket%20v1_1%20Concept.png)
+
 ## 2022-10-13
-Design new concept and reorganized project with version.  New concept uses custom avionics with an 18650 battery.  Ejection charge controlled by flight computer.  The parachute will be protected by placing the ejection charge on a moving bulkhead above the parachute. The engine doesn't have any significant restraining clips as it would have an ejection charge and therefore should only be pushed into the rocket.  Like the v0 design (formerly Basic Model Rocket), the nose cone has a nose cone 3D printed as a single piece.
+Designed new concept and reorganized project with version.  New concept uses custom avionics with an 18650 battery.  Ejection charge controlled by flight computer.  The parachute will be protected by placing the ejection charge on a moving bulkhead above the parachute. The engine doesn't have any significant restraining clips as it would have an ejection charge and therefore should only be pushed into the rocket.  Like the v0 design (formerly Basic Model Rocket), the nose cone has a nose cone 3D printed as a single piece.
 mechanical/Rocket V1/Rocket v1_0 Concept.png
+
 ![Rocket v1.0 Concept](https://github.com/pburgeson/minifalcon9/blob/master/mechanical/Rocket%20V1/Rocket%20v1_0%20Concept.png)
 
 ## 2020-10-11
