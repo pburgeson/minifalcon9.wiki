@@ -1,6 +1,11 @@
 # Rocket v1 Design Journal
 Record of design process and decisions made for rocket v1.
 
+## 2022-10-22 - Avionics Block Diagram v1
+Created first pass at block diagram for the flight computer which encapsulates all of the avionics for the v1 rocket.  Next step will be to start creating the schematic for the complete flight computer.  I will rely on components sold by Sparkfun electronics as they make their schematics available.
+
+![Rocket v1.0 Concept](https://github.com/pburgeson/minifalcon9/blob/master/avionics/Avionics%20Block%20Diagram%20v1.png)
+
 ## 2022-10-14 - Ejection Charge Placement Change
 Tweaked concept to place ejection charge on the fixed avionics housing.  This eliminates the issue of having the wiring for the ejection charge be attached a moving bulkhead.  This created a new issue of protecting the parachute from the ejection charge.  A moving bulkhead is shown, but some simple wadding may be an easier, more reliable solution.
 
@@ -23,7 +28,7 @@ Design first version of 3D Printed Integrated Tail.  It includes fins, engine mo
 ![Integrated Tail v1 View 1](https://github.com/pburgeson/minifalcon9/blob/master/mechanical/Rocket%20v0/Integrated%20Tail%20v1%20View%201.jpg)
 ![Integrated Tail v1 View 2](https://github.com/pburgeson/minifalcon9/blob/master/mechanical/Rocket%20v0/Integrated%20Tail%20v1%20View%202.jpg)
 
-## 202-10-06
+## 2020-10-06
 3D Printed update to design to address issues from 10-5.  This version worked quite well.  I increased the width of the engine clips and made them thicker.  Widening the clips also stiffened the system but I'd say it was still a bit flimsy.  The wall thickness was higher but it required the printer to vibrate back and forth for the interior where I was going for a smooth 3 smooth shells.  I'll reduce wall thickness slightly to try to address this.  I may need to just get the open source controller for my printer to have more control.
 
 [CAD Model](https://a360.co/30GIt5Y)
